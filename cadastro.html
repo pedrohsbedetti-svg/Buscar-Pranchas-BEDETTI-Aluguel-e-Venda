@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Criar Conta — BEDETTI Aluguel e Venda de Pranchas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==============================
+       HEADER
+  ============================== -->
+  <header class="site-header">
+    <div class="header-inner">
+
+      <a href="index.html" class="header-logo">
+        <img
+          src="https://i.ibb.co/9kM6K6kV/imagem-2026-06-01-210527853-removebg-preview.png"
+          alt="Bedetti — Aluguel e Venda de Pranchas"
+        />
+      </a>
+
+      <nav class="header-nav" aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="produtos.html">Pranchas</a>
+        <a href="busca.html">Buscar</a>
+        <a href="quem-somos.html">Quem Somos</a>
+        <a href="contato.html">Contato</a>
+        <a href="cadastro.html" class="active">Cadastro</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="busca.html"   class="header-icon-btn" title="Buscar">🔍</a>
+        <a href="pedidos.html" class="header-icon-btn" title="Meu pedido">🛒</a>
+        <a href="cadastro.html" class="btn btn-primary btn-sm">Entrar</a>
+      </div>
+
+    </div>
+  </header>
+  <!-- /HEADER -->
+
+
+  <!-- ==============================
+       PÁGINA SPLIT: PAINEL ESQUERDO + FORMULÁRIO
+  ============================== -->
+  <main class="cad-page">
+
+    <!-- ============================
+         PAINEL ESQUERDO — VISUAL
+    ============================ -->
+    <aside class="cad-panel-left">
+      <div class="cad-panel-left-content">
+
+        <!-- logo branca no fundo escuro -->
+        <img
+          src="https://i.ibb.co/dscyhtr1/Chat-GPT-Image-9-de-jun-de-2026-19-46-33-removebg-preview.png"
+          alt="Bedetti"
+          class="cad-panel-logo"
+        />
+
+        <div>
+          <h2>Entre para a família <em>Bedetti</em> e pegue mais ondas</h2>
+          <p style="margin-top: 0.8rem;">
+            Crie sua conta gratuitamente e tenha acesso a reservas rápidas,
+            histórico de pedidos, ofertas exclusivas e muito mais.
+          </p>
+        </div>
+
+        <!-- benefícios de criar conta -->
+        <div class="cad-beneficios">
+
+          <div class="cad-beneficio-item">
+            <span class="cad-beneficio-icon">⚡</span>
+            <div class="cad-beneficio-texto">
+              <h4>Reservas em 1 clique</h4>
+              <p>Salve suas pranchas favoritas e reserve sem precisar preencher dados toda vez.</p>
+            </div>
+          </div>
+
+          <div class="cad-beneficio-item">
+            <span class="cad-beneficio-icon">🎁</span>
+            <div class="cad-beneficio-texto">
+              <h4>Ofertas exclusivas para membros</h4>
+              <p>Descontos especiais, promoções antecipadas e condições que só clientes cadastrados têm.</p>
+            </div>
+          </div>
+
+          <div class="cad-beneficio-item">
+            <span class="cad-beneficio-icon">📦</span>
+            <div class="cad-beneficio-texto">
+              <h4>Acompanhe seus pedidos</h4>
+              <p>Histórico completo de aluguéis e compras, status em tempo real e recibos digitais.</p>
+            </div>
+          </div>
+
+          <div class="cad-beneficio-item">
+            <span class="cad-beneficio-icon">🌊</span>
+            <div class="cad-beneficio-texto">
+              <h4>Sugestões personalizadas</h4>
+              <p>Recomendações de pranchas baseadas no seu nível, estilo e histórico de surf.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- depoimento -->
+        <div class="cad-depo">
+          <p class="cad-depo-texto">
+            "Desde que criei minha conta na Bedetti, reservar uma prancha virou algo
+            de 2 minutos. Nunca mais fui para a praia sem o equipamento certo!"
+          </p>
+          <div class="cad-depo-autor">
+            <div class="cad-depo-avatar">
+              <img
+                src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?w=100&auto=format&fit=crop&crop=face"
+                alt="Pedro Alves"
+              />
+            </div>
+            <div>
+              <p class="cad-depo-nome">Pedro Alves</p>
+              <p class="cad-depo-local">📍 São Paulo, SP — Membro desde 2023</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </aside>
+    <!-- /PAINEL ESQUERDO -->
+
+
+    <!-- ============================
+         PAINEL DIREITO — FORMULÁRIO
+    ============================ -->
+    <div class="cad-panel-right">
+      <div class="cad-form-wrap">
+
+        <!-- cabeçalho -->
+        <div class="cad-form-header">
+          <h1>Criar conta grátis</h1>
+          <p>Preencha os dados abaixo para começar. Leva menos de 2 minutos!</p>
+        </div>
+
+        <!-- card do formulário -->
+        <div class="cad-form-card">
+
+          <!-- indicador de progresso (3 etapas) -->
+          <div class="cad-progresso" role="progressbar" aria-label="Progresso do cadastro">
+            <div class="cad-step ativo">
+              <div class="cad-step-num">1</div>
+              <span class="cad-step-label">Dados pessoais</span>
+            </div>
+            <div class="cad-step">
+              <div class="cad-step-num">2</div>
+              <span class="cad-step-label">Acesso</span>
+            </div>
+            <div class="cad-step">
+              <div class="cad-step-num">3</div>
+              <span class="cad-step-label">Preferências</span>
+            </div>
+          </div>
+
+
+          <!-- ========================
+               ETAPA 1 — DADOS PESSOAIS
+          ======================== -->
+          <div class="cad-secao">
+            <div style="margin-bottom: 1.2rem;">
+              <span class="section-eyebrow" style="font-size: 0.7rem;">Etapa 1 de 3</span>
+              <h3 style="font-size: 1rem; color: var(--azul-escuro); margin-top: 0.2rem;">Dados pessoais</h3>
+            </div>
+
+            <!-- Nome e Sobrenome -->
+            <div class="cad-row">
+              <div class="cad-group">
+                <label for="cad-nome">Nome <span class="req">*</span></label>
+                <input
+                  type="text"
+                  id="cad-nome"
+                  class="cad-input"
+                  placeholder="Ex.: João"
+                  autocomplete="given-name"
+                  required
+                />
+              </div>
+              <div class="cad-group">
+                <label for="cad-sobrenome">Sobrenome <span class="req">*</span></label>
+                <input
+                  type="text"
+                  id="cad-sobrenome"
+                  class="cad-input"
+                  placeholder="Ex.: Silva"
+                  autocomplete="family-name"
+                  required
+                />
+              </div>
+            </div>
+
+            <!-- CPF e Data de nascimento -->
+            <div class="cad-row">
+              <div class="cad-group">
+                <label for="cad-cpf">CPF <span class="req">*</span></label>
+                <input
+                  type="text"
+                  id="cad-cpf"
+                  class="cad-input"
+                  placeholder="000.000.000-00"
+                  maxlength="14"
+                  required
+                />
+              </div>
+              <div class="cad-group">
+                <label for="cad-nascimento">Data de Nascimento <span class="req">*</span></label>
+                <input
+                  type="date"
+                  id="cad-nascimento"
+                  class="cad-input"
+                  required
+                />
+              </div>
+            </div>
+
+            <!-- Telefone -->
+            <div class="cad-group">
+              <label for="cad-telefone">Telefone / WhatsApp <span class="req">*</span></label>
+              <input
+                type="tel"
+                id="cad-telefone"
+                class="cad-input"
+                placeholder="(48) 99999-0000"
+                autocomplete="tel"
+                required
+              />
+            </div>
+
+            <!-- Gênero e Nível de surf -->
+            <div class="cad-row">
+              <div class="cad-group">
+                <label for="cad-genero">Gênero</label>
+                <select id="cad-genero" class="cad-select">
+                  <option value="" disabled selected>Selecione</option>
+                  <option value="m">Masculino</option>
+                  <option value="f">Feminino</option>
+                  <option value="nb">Não-binário</option>
+                  <option value="pnd">Prefiro não dizer</option>
+                </select>
+              </div>
+              <div class="cad-group">
+                <label for="cad-nivel">Nível no surf</label>
+                <select id="cad-nivel" class="cad-select">
+                  <option value="" disabled selected>Selecione</option>
+                  <option value="nunca">Nunca surfei</option>
+                  <option value="iniciante">Iniciante</option>
+                  <option value="intermediario">Intermediário</option>
+                  <option value="avancado">Avançado</option>
+                  <option value="profissional">Profissional</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+
+          <!-- divisor visual -->
+          <div class="cad-divider"><span>Dados de acesso</span></div>
+
+
+          <!-- ========================
+               ETAPA 2 — ACESSO
+          ======================== -->
+          <div class="cad-secao">
+            <div style="margin-bottom: 1.2rem;">
+              <span class="section-eyebrow" style="font-size: 0.7rem;">Etapa 2 de 3</span>
+              <h3 style="font-size: 1rem; color: var(--azul-escuro); margin-top: 0.2rem;">Dados de acesso</h3>
+            </div>
+
+            <!-- E-mail -->
+            <div class="cad-group">
+              <label for="cad-email">E-mail <span class="req">*</span></label>
+              <input
+                type="email"
+                id="cad-email"
+                class="cad-input"
+                placeholder="seu@email.com"
+                autocomplete="email"
+                required
+              />
+            </div>
+
+            <!-- Senha -->
+            <div class="cad-group">
+              <label for="cad-senha">Senha <span class="req">*</span></label>
+              <div class="cad-input-wrap">
+                <input
+                  type="password"
+                  id="cad-senha"
+                  class="cad-input"
+                  placeholder="Mínimo 8 caracteres"
+                  autocomplete="new-password"
+                  required
+                />
+                <span class="cad-input-icon" title="Mostrar/ocultar senha">👁</span>
+              </div>
+
+              <!-- medidor de força da senha -->
+              <div class="cad-senha-forca">
+                <div class="cad-forca-barras">
+                  <div class="cad-forca-barra media"></div>
+                  <div class="cad-forca-barra media"></div>
+                  <div class="cad-forca-barra"></div>
+                  <div class="cad-forca-barra"></div>
+                </div>
+                <span class="cad-forca-label">Força da senha: Média</span>
+              </div>
+
+              <!-- dicas de senha -->
+              <div class="cad-senha-dicas">
+                <span class="cad-senha-dica ok">Mínimo de 8 caracteres</span>
+                <span class="cad-senha-dica">Pelo menos uma letra maiúscula</span>
+                <span class="cad-senha-dica">Pelo menos um número</span>
+                <span class="cad-senha-dica">Pelo menos um caractere especial (!@#$)</span>
+              </div>
+            </div>
+
+            <!-- Confirmar Senha -->
+            <div class="cad-group">
+              <label for="cad-confirmar-senha">Confirmar Senha <span class="req">*</span></label>
+              <div class="cad-input-wrap">
+                <input
+                  type="password"
+                  id="cad-confirmar-senha"
+                  class="cad-input"
+                  placeholder="Repita a senha"
+                  autocomplete="new-password"
+                  required
+                />
+                <span class="cad-input-icon" title="Mostrar/ocultar senha">👁</span>
+              </div>
+            </div>
+          </div>
+
+
+          <!-- divisor visual -->
+          <div class="cad-divider"><span>Preferências</span></div>
+
+
+          <!-- ========================
+               ETAPA 3 — PREFERÊNCIAS
+          ======================== -->
+          <div class="cad-secao">
+            <div style="margin-bottom: 1.2rem;">
+              <span class="section-eyebrow" style="font-size: 0.7rem;">Etapa 3 de 3</span>
+              <h3 style="font-size: 1rem; color: var(--azul-escuro); margin-top: 0.2rem;">Preferências</h3>
+            </div>
+
+            <!-- Tipo de prancha preferido -->
+            <div class="cad-group">
+              <label for="cad-prancha-pref">Tipo de prancha preferido</label>
+              <select id="cad-prancha-pref" class="cad-select">
+                <option value="" disabled selected>Selecione (opcional)</option>
+                <option value="shortboard">Shortboard</option>
+                <option value="longboard">Longboard</option>
+                <option value="fish">Fish</option>
+                <option value="evolution">Evolution</option>
+                <option value="funboard">Funboard</option>
+                <option value="nao-sei">Ainda não sei</option>
+              </select>
+            </div>
+
+            <!-- Interesse principal -->
+            <div class="cad-group">
+              <label for="cad-interesse">Meu interesse principal é</label>
+              <select id="cad-interesse" class="cad-select">
+                <option value="" disabled selected>Selecione (opcional)</option>
+                <option value="aluguel">🤙 Alugar pranchas</option>
+                <option value="compra">🏄 Comprar pranchas</option>
+                <option value="ambos">🌊 Os dois — aluguel e compra</option>
+              </select>
+            </div>
+
+            <!-- Aceites e checkboxes -->
+            <div style="margin-top: 1.2rem;">
+
+              <div class="cad-check">
+                <input type="checkbox" id="cad-termos" required />
+                <label for="cad-termos">
+                  Concordo com os
+                  <a href="#">Termos de Uso</a>
+                  e a
+                  <a href="#">Política de Privacidade</a>
+                  da Bedetti. <span class="req">*</span>
+                </label>
+              </div>
+
+              <div class="cad-check">
+                <input type="checkbox" id="cad-newsletter" />
+                <label for="cad-newsletter">
+                  Quero receber novidades, promoções e dicas de surf da Bedetti por e-mail e WhatsApp.
+                </label>
+              </div>
+
+              <div class="cad-check">
+                <input type="checkbox" id="cad-maior" required />
+                <label for="cad-maior">
+                  Confirmo que tenho 18 anos ou mais, ou que possuo autorização de um responsável legal. <span class="req">*</span>
+                </label>
+              </div>
+
+            </div>
+          </div>
+
+
+          <!-- Botão de criar conta -->
+          <button type="submit" class="cad-btn-submit">
+            🌊 Criar Minha Conta Grátis
+          </button>
+
+          <!-- Link para login -->
+          <p class="cad-login-link">
+            Já tem uma conta?
+            <a href="#">Entrar agora →</a>
+          </p>
+
+          <!-- nota de segurança -->
+          <div class="cad-seguranca">
+            🔒 Seus dados estão protegidos e criptografados. Nunca compartilhamos com terceiros.
+          </div>
+
+        </div>
+        <!-- /FORM CARD -->
+
+      </div>
+    </div>
+    <!-- /PAINEL DIREITO -->
+
+  </main>
+  <!-- /CAD PAGE -->
+
+
+  <!-- ==============================
+       POR QUE CRIAR UMA CONTA?
+  ============================== -->
+  <section class="cad-porque">
+    <div class="container">
+
+      <div class="text-center">
+        <span class="section-eyebrow">Vantagens exclusivas</span>
+        <h2 class="section-title">Por que criar uma conta na Bedetti?</h2>
+        <p class="section-subtitle">
+          Mais do que um cadastro — é a sua entrada para uma experiência de surf completa.
+        </p>
+      </div>
+
+      <div class="cad-porque-grid">
+
+        <div class="cad-porque-item">
+          <span class="cad-porque-icon">⚡</span>
+          <h4>Reservas Instantâneas</h4>
+          <p>
+            Com sua conta criada, reserve qualquer prancha em menos de 1 minuto, sem precisar
+            preencher dados toda vez. Rápido como uma onda!
+          </p>
+        </div>
+
+        <div class="cad-porque-item">
+          <span class="cad-porque-icon">💰</span>
+          <h4>Preços e Descontos Especiais</h4>
+          <p>
+            Membros cadastrados têm acesso a promoções exclusivas, descontos progressivos
+            em aluguéis frequentes e condições especiais de parcelamento.
+          </p>
+        </div>
+
+        <div class="cad-porque-item">
+          <span class="cad-porque-icon">📋</span>
+          <h4>Histórico Completo</h4>
+          <p>
+            Acompanhe todas as suas reservas, compras e aluguéis em um só lugar,
+            com recibos digitais e status em tempo real.
+          </p>
+        </div>
+
+        <div class="cad-porque-item">
+          <span class="cad-porque-icon">🎯</span>
+          <h4>Recomendações Personalizadas</h4>
+          <p>
+            Com base no seu nível e histórico, nossa equipe e o sistema indicam
+            sempre a prancha mais adequada para o seu surf.
+          </p>
+        </div>
+
+        <div class="cad-porque-item">
+          <span class="cad-porque-icon">🔔</span>
+          <h4>Alertas de Disponibilidade</h4>
+          <p>
+            Seja notificado quando a prancha que você quer estiver disponível para
+            aluguel ou quando uma promoção for lançada.
+          </p>
+        </div>
+
+        <div class="cad-porque-item">
+          <span class="cad-porque-icon">🏆</span>
+          <h4>Programa de Fidelidade</h4>
+          <p>
+            Acumule pontos a cada aluguel ou compra e troque por descontos, pranchas
+            gratuitas e experiências exclusivas no mar.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- /POR QUE CRIAR CONTA -->
+
+
+  <!-- ==============================
+       CTA FINAL
+  ============================== -->
+  <section class="cta-banner">
+    <div class="cta-banner-bg" role="presentation"></div>
+    <div class="cta-banner-content">
+      <span class="section-eyebrow" style="color: var(--azul-claro)">Já tem uma conta?</span>
+      <h2>O mar está esperando por você</h2>
+      <p>
+        Faça login e retome de onde parou. Suas pranchas favoritas, histórico de pedidos
+        e promoções exclusivas estão te aguardando.
+      </p>
+      <div class="cta-banner-actions">
+        <a href="#" class="btn btn-outline">Fazer Login</a>
+        <a href="produtos.html" class="btn btn-primary">Ver Pranchas</a>
+      </div>
+    </div>
+  </section>
+  <!-- /CTA -->
+
+
+  <!-- ==============================
+       FOOTER
+  ============================== -->
+  <footer class="site-footer">
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <img
+            src="https://i.ibb.co/dscyhtr1/Chat-GPT-Image-9-de-jun-de-2026-19-46-33-removebg-preview.png"
+            alt="Bedetti"
+          />
+          <p>
+            Aluguel e venda de pranchas com qualidade premium, atendimento especializado
+            e amor pelo surf. Do mar à memória.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h5>Navegação</h5>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="produtos.html">Pranchas</a></li>
+            <li><a href="busca.html">Buscar</a></li>
+            <li><a href="quem-somos.html">Quem Somos</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Serviços</h5>
+          <ul>
+            <li><a href="produtos.html">Aluguel de Pranchas</a></li>
+            <li><a href="produtos.html">Venda de Pranchas</a></li>
+            <li><a href="pedidos.html">Meus Pedidos</a></li>
+            <li><a href="cadastro.html">Criar Conta</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Contato</h5>
+          <ul>
+            <li><a href="#">📍 Av. do Mar, 420 — Floripa/SC</a></li>
+            <li><a href="#">📞 (48) 99999-0000</a></li>
+            <li><a href="#">✉️ contato@bedetti.com.br</a></li>
+            <li><a href="#">Seg–Sáb: 8h às 18h</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Bedetti — Aluguel e Venda de Pranchas. Todos os direitos reservados.</span>
+        <span>Feito com 🌊 para quem ama o mar</span>
+      </div>
+
+    </div>
+  </footer>
+  <!-- /FOOTER -->
+
+</body>
+</html>

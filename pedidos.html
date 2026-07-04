@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meu Pedido — BEDETTI Aluguel e Venda de Pranchas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==============================
+       HEADER
+  ============================== -->
+  <header class="site-header">
+    <div class="header-inner">
+
+      <a href="index.html" class="header-logo">
+        <img
+          src="https://i.ibb.co/9kM6K6kV/imagem-2026-06-01-210527853-removebg-preview.png"
+          alt="Bedetti — Aluguel e Venda de Pranchas"
+        />
+      </a>
+
+      <nav class="header-nav" aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="produtos.html">Pranchas</a>
+        <a href="busca.html">Buscar</a>
+        <a href="quem-somos.html">Quem Somos</a>
+        <a href="contato.html">Contato</a>
+        <a href="cadastro.html">Cadastro</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="busca.html"    class="header-icon-btn" title="Buscar">🔍</a>
+        <a href="pedidos.html"  class="header-icon-btn" title="Meu pedido" style="background:var(--azul-medio);color:#fff;">🛒</a>
+        <a href="cadastro.html" class="btn btn-primary btn-sm">Entrar</a>
+      </div>
+
+    </div>
+  </header>
+  <!-- /HEADER -->
+
+
+  <!-- ==============================
+       HERO — MEU PEDIDO
+  ============================== -->
+  <section class="ped-hero">
+    <div class="ped-hero-content">
+
+      <div class="ped-hero-texto">
+        <nav class="breadcrumb" style="justify-content:flex-start; margin-bottom:0.6rem;" aria-label="Breadcrumb">
+          <a href="index.html">Início</a>
+          <span>›</span>
+          <span>Meu Pedido</span>
+        </nav>
+        <h1>🛒 Meu Pedido</h1>
+        <p>Revise os itens, escolha as datas e finalize sua reserva ou compra.</p>
+      </div>
+
+      <!-- etapas do checkout -->
+      <div class="ped-etapas" role="progressbar" aria-label="Etapas do checkout">
+
+        <div class="ped-etapa ativa">
+          <div class="ped-etapa-num">1</div>
+          <span class="ped-etapa-label">Carrinho</span>
+        </div>
+
+        <div class="ped-etapa">
+          <div class="ped-etapa-num">2</div>
+          <span class="ped-etapa-label">Dados</span>
+        </div>
+
+        <div class="ped-etapa">
+          <div class="ped-etapa-num">3</div>
+          <span class="ped-etapa-label">Pagamento</span>
+        </div>
+
+        <div class="ped-etapa">
+          <div class="ped-etapa-num">4</div>
+          <span class="ped-etapa-label">Confirmação</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- /HERO -->
+
+
+  <!-- ==============================
+       FAIXA DE GARANTIAS
+  ============================== -->
+  <div class="ped-garantias-faixa">
+    <div class="container">
+      <div class="ped-garantias-inner">
+
+        <div class="ped-garantia-bloco">
+          <span class="ped-garantia-bloco-icon">🔒</span>
+          <div>
+            <h5>Pagamento seguro</h5>
+            <p>Dados criptografados e protegidos em toda a transação.</p>
+          </div>
+        </div>
+
+        <div class="ped-garantia-bloco">
+          <span class="ped-garantia-bloco-icon">✅</span>
+          <div>
+            <h5>Prancha revisada</h5>
+            <p>Todos os equipamentos são inspecionados antes de cada uso.</p>
+          </div>
+        </div>
+
+        <div class="ped-garantia-bloco">
+          <span class="ped-garantia-bloco-icon">↩️</span>
+          <div>
+            <h5>Cancelamento grátis</h5>
+            <p>Cancele sem custo até 24h antes da retirada.</p>
+          </div>
+        </div>
+
+        <div class="ped-garantia-bloco">
+          <span class="ped-garantia-bloco-icon">📞</span>
+          <div>
+            <h5>Suporte humano</h5>
+            <p>Nossa equipe está pronta para te ajudar por WhatsApp e telefone.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  <!-- /GARANTIAS FAIXA -->
+
+
+  <!-- ==============================
+       CONTEÚDO PRINCIPAL
+  ============================== -->
+  <main class="ped-main">
+    <div class="container">
+      <div class="ped-layout">
+
+        <!-- ============================
+             COLUNA ESQUERDA — ITENS
+        ============================ -->
+        <div class="ped-coluna-itens">
+
+          <!-- cabeçalho da lista -->
+          <div class="ped-lista-header">
+            <h2 class="ped-lista-titulo">Itens no pedido</h2>
+            <span class="ped-lista-qtd">3 itens</span>
+          </div>
+
+
+          <!-- ========================
+               ITEM 1 — ALUGUEL
+          ======================== -->
+          <div class="ped-item-card">
+
+            <div class="ped-item-inner">
+
+              <!-- imagem -->
+              <div class="ped-item-img">
+                <img
+                  src="https://images.unsplash.com/photo-1574269909862-7e1d70bb8078?w=300&auto=format&fit=crop"
+                  alt="Fish 6'0"
+                />
+              </div>
+
+              <!-- corpo -->
+              <div class="ped-item-body">
+                <div>
+                  <div class="ped-item-topo">
+                    <span class="badge badge-aluguel">🤙 Aluguel</span>
+                  </div>
+                  <p class="ped-item-nome" style="margin-top:0.4rem;">Fish 6'0 — Performance em Ondas Curtas</p>
+                </div>
+
+                <div class="ped-item-meta">
+                  <span class="ped-item-detalhe">
+                    💰 <strong>R$ 49,90 / dia</strong>
+                  </span>
+                  <span class="ped-item-detalhe">
+                    📏 <strong>6'0 · Twin · FCS II</strong>
+                  </span>
+                  <span class="ped-item-detalhe">
+                    🏄 <strong>Intermediário / Avançado</strong>
+                  </span>
+                </div>
+
+                <!-- seletor de dias -->
+                <div class="ped-item-dias">
+                  <label>Dias:</label>
+                  <div class="ped-dias-ctrl">
+                    <button class="ped-dias-ctrl-btn" type="button" aria-label="Diminuir">−</button>
+                    <span class="ped-dias-ctrl-num">3</span>
+                    <button class="ped-dias-ctrl-btn" type="button" aria-label="Aumentar">+</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- preço + remover -->
+              <div class="ped-item-preco-col">
+                <p class="ped-item-preco-unit">3 dias × R$ 49,90</p>
+                <p class="ped-item-preco-total">R$ 149,70</p>
+                <button class="ped-item-remover" type="button">🗑 Remover</button>
+              </div>
+
+            </div>
+
+            <!-- datas de retirada/devolução -->
+            <div class="ped-item-datas">
+              <div class="ped-item-data-grupo">
+                <span class="ped-item-data-label">📅 Retirada:</span>
+                <input type="date" class="ped-item-data-input" value="2026-07-10" aria-label="Data de retirada" />
+              </div>
+              <span class="ped-item-datas-sep">→</span>
+              <div class="ped-item-data-grupo">
+                <span class="ped-item-data-label">📅 Devolução:</span>
+                <input type="date" class="ped-item-data-input" value="2026-07-13" aria-label="Data de devolução" />
+              </div>
+            </div>
+
+            <!-- nota/observação -->
+            <div class="ped-item-nota">
+              <input
+                type="text"
+                placeholder="💬 Alguma observação sobre este item? (opcional)"
+                aria-label="Observação sobre o item"
+              />
+            </div>
+
+          </div>
+          <!-- /ITEM 1 -->
+
+
+          <!-- ========================
+               ITEM 2 — ALUGUEL
+          ======================== -->
+          <div class="ped-item-card">
+
+            <div class="ped-item-inner">
+
+              <div class="ped-item-img">
+                <img
+                  src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?w=300&auto=format&fit=crop&crop=bottom"
+                  alt="Evolution Soft 8'0"
+                />
+              </div>
+
+              <div class="ped-item-body">
+                <div>
+                  <div class="ped-item-topo">
+                    <span class="badge badge-aluguel">🤙 Aluguel</span>
+                  </div>
+                  <p class="ped-item-nome" style="margin-top:0.4rem;">Evolution Soft 8'0 — Ideal para Iniciantes</p>
+                </div>
+
+                <div class="ped-item-meta">
+                  <span class="ped-item-detalhe">
+                    💰 <strong>R$ 34,90 / dia</strong>
+                  </span>
+                  <span class="ped-item-detalhe">
+                    📏 <strong>8'0 · Soft Top · Tri-fin</strong>
+                  </span>
+                  <span class="ped-item-detalhe">
+                    🏄 <strong>Iniciante</strong>
+                  </span>
+                </div>
+
+                <div class="ped-item-dias">
+                  <label>Dias:</label>
+                  <div class="ped-dias-ctrl">
+                    <button class="ped-dias-ctrl-btn" type="button" aria-label="Diminuir">−</button>
+                    <span class="ped-dias-ctrl-num">3</span>
+                    <button class="ped-dias-ctrl-btn" type="button" aria-label="Aumentar">+</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ped-item-preco-col">
+                <p class="ped-item-preco-unit">3 dias × R$ 34,90</p>
+                <p class="ped-item-preco-total">R$ 104,70</p>
+                <button class="ped-item-remover" type="button">🗑 Remover</button>
+              </div>
+
+            </div>
+
+            <div class="ped-item-datas">
+              <div class="ped-item-data-grupo">
+                <span class="ped-item-data-label">📅 Retirada:</span>
+                <input type="date" class="ped-item-data-input" value="2026-07-10" aria-label="Data de retirada" />
+              </div>
+              <span class="ped-item-datas-sep">→</span>
+              <div class="ped-item-data-grupo">
+                <span class="ped-item-data-label">📅 Devolução:</span>
+                <input type="date" class="ped-item-data-input" value="2026-07-13" aria-label="Data de devolução" />
+              </div>
+            </div>
+
+            <div class="ped-item-nota">
+              <input
+                type="text"
+                placeholder="💬 Alguma observação sobre este item? (opcional)"
+                aria-label="Observação sobre o item"
+              />
+            </div>
+
+          </div>
+          <!-- /ITEM 2 -->
+
+
+          <!-- ========================
+               ITEM 3 — VENDA
+          ======================== -->
+          <div class="ped-item-card">
+
+            <div class="ped-item-inner">
+
+              <div class="ped-item-img">
+                <img
+                  src="https://images.unsplash.com/photo-1520443240718-e2cda81c4740?w=300&auto=format&fit=crop"
+                  alt="Longboard 9'0"
+                />
+              </div>
+
+              <div class="ped-item-body">
+                <div>
+                  <div class="ped-item-topo">
+                    <span class="badge badge-venda">🏄 Venda</span>
+                  </div>
+                  <p class="ped-item-nome" style="margin-top:0.4rem;">Longboard Classic 9'0 — Estilo e Elegância</p>
+                </div>
+
+                <div class="ped-item-meta">
+                  <span class="ped-item-detalhe">
+                    💰 <strong>R$ 2.199,90</strong>
+                  </span>
+                  <span class="ped-item-detalhe">
+                    📏 <strong>9'0 · Single fin · PU</strong>
+                  </span>
+                  <span class="ped-item-detalhe">
+                    🏄 <strong>Todos os níveis</strong>
+                  </span>
+                </div>
+
+                <!-- quantidade (venda) -->
+                <div class="ped-item-dias">
+                  <label>Quantidade:</label>
+                  <div class="ped-dias-ctrl">
+                    <button class="ped-dias-ctrl-btn" type="button" aria-label="Diminuir">−</button>
+                    <span class="ped-dias-ctrl-num">1</span>
+                    <button class="ped-dias-ctrl-btn" type="button" aria-label="Aumentar">+</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ped-item-preco-col">
+                <p class="ped-item-preco-unit">1 unidade</p>
+                <p class="ped-item-preco-total">R$ 2.199,90</p>
+                <button class="ped-item-remover" type="button">🗑 Remover</button>
+              </div>
+
+            </div>
+
+            <div class="ped-item-nota">
+              <input
+                type="text"
+                placeholder="💬 Alguma observação sobre este item? (opcional)"
+                aria-label="Observação sobre o item"
+                style="margin-top: 0;"
+              />
+            </div>
+
+          </div>
+          <!-- /ITEM 3 -->
+
+
+          <!-- ========================
+               CUPOM DE DESCONTO
+          ======================== -->
+          <div class="ped-cupom">
+            <p class="ped-cupom-titulo">🏷️ Cupom de desconto</p>
+            <div class="ped-cupom-form">
+              <input
+                type="text"
+                class="ped-cupom-input"
+                placeholder="Digite seu cupom aqui"
+                aria-label="Código do cupom"
+              />
+              <button class="ped-cupom-btn" type="button">Aplicar</button>
+            </div>
+            <!-- exemplo de cupom aplicado -->
+            <div class="ped-cupom-aplicado">
+              ✅ Cupom <strong>SURF10</strong> aplicado — 10% de desconto!
+            </div>
+          </div>
+
+
+          <!-- ========================
+               OPÇÕES DE RETIRADA
+          ======================== -->
+          <div class="ped-retirada">
+            <p class="ped-retirada-titulo">📍 Como você quer retirar?</p>
+            <div class="ped-retirada-opcoes">
+
+              <label class="ped-retirada-opcao selecionada">
+                <input type="radio" name="retirada" value="loja" checked />
+                <div class="ped-retirada-opcao-texto">
+                  <h5>🏪 Retirada na loja — Grátis</h5>
+                  <p>Av. do Mar, 420 — Praia da Joaquina, Florianópolis/SC<br>
+                  Seg a Sáb: 8h às 18h · Dom e feriados: 8h às 14h</p>
+                </div>
+              </label>
+
+              <label class="ped-retirada-opcao">
+                <input type="radio" name="retirada" value="entrega" />
+                <div class="ped-retirada-opcao-texto">
+                  <h5>🚚 Entrega no endereço (somente para compras)</h5>
+                  <p>Disponível para pranchas de venda. Frete calculado no próximo passo
+                  conforme o CEP de destino. Prazo: 5 a 10 dias úteis.</p>
+                </div>
+              </label>
+
+            </div>
+          </div>
+
+        </div>
+        <!-- /COLUNA ITENS -->
+
+
+        <!-- ============================
+             COLUNA DIREITA — RESUMO
+        ============================ -->
+        <aside class="ped-resumo" aria-label="Resumo do pedido">
+
+          <!-- cabeçalho -->
+          <div class="ped-resumo-header">
+            <h3>📋 Resumo do Pedido</h3>
+            <p>3 itens selecionados</p>
+          </div>
+
+          <!-- corpo com valores -->
+          <div class="ped-resumo-body">
+
+            <div class="ped-resumo-linha">
+              <span>Fish 6'0 — 3 dias</span>
+              <span>R$ 149,70</span>
+            </div>
+
+            <div class="ped-resumo-linha">
+              <span>Evolution Soft 8'0 — 3 dias</span>
+              <span>R$ 104,70</span>
+            </div>
+
+            <div class="ped-resumo-linha">
+              <span>Longboard Classic 9'0</span>
+              <span>R$ 2.199,90</span>
+            </div>
+
+            <div class="ped-resumo-sep"></div>
+
+            <div class="ped-resumo-linha">
+              <span>Subtotal</span>
+              <span>R$ 2.454,30</span>
+            </div>
+
+            <div class="ped-resumo-linha">
+              <span>Retirada na loja</span>
+              <span style="color:#10b981; font-weight:700;">Grátis</span>
+            </div>
+
+            <div class="ped-resumo-linha desconto">
+              <span>🏷️ Cupom SURF10 (−10%)</span>
+              <span>− R$ 245,43</span>
+            </div>
+
+            <div class="ped-resumo-sep"></div>
+
+            <!-- total -->
+            <div class="ped-resumo-total">
+              <span>Total</span>
+              <strong>R$ 2.208,87</strong>
+            </div>
+
+            <p class="ped-resumo-parcelamento">
+              ou 10× de R$ 220,88 sem juros no cartão
+            </p>
+
+            <!-- botão finalizar -->
+            <button class="ped-btn-finalizar" type="button">
+              🌊 Finalizar Pedido →
+            </button>
+
+            <!-- botão continuar comprando -->
+            <a href="produtos.html" class="ped-btn-continuar">
+              ← Continuar comprando
+            </a>
+
+          </div>
+
+          <!-- garantias -->
+          <div class="ped-resumo-garantias">
+            <div class="ped-garantia-item">
+              <span class="gi-icon">🔒</span>
+              <span>Pagamento 100% seguro e criptografado</span>
+            </div>
+            <div class="ped-garantia-item">
+              <span class="gi-icon">↩️</span>
+              <span>Cancelamento grátis até 24h antes da retirada</span>
+            </div>
+            <div class="ped-garantia-item">
+              <span class="gi-icon">✅</span>
+              <span>Equipamentos revisados e em perfeito estado</span>
+            </div>
+            <div class="ped-garantia-item">
+              <span class="gi-icon">📞</span>
+              <span>Suporte via WhatsApp: (48) 99999-0000</span>
+            </div>
+          </div>
+
+          <!-- formas de pagamento -->
+          <div class="ped-pagamentos">
+            <p>Formas de pagamento aceitas</p>
+            <div class="ped-pagamentos-lista">
+              <div class="ped-pag-icon">PIX</div>
+              <div class="ped-pag-icon">VISA</div>
+              <div class="ped-pag-icon">MC</div>
+              <div class="ped-pag-icon">ELO</div>
+              <div class="ped-pag-icon">AMEX</div>
+              <div class="ped-pag-icon">💵</div>
+            </div>
+          </div>
+
+        </aside>
+        <!-- /RESUMO -->
+
+      </div>
+    </div>
+  </main>
+  <!-- /CONTEÚDO PRINCIPAL -->
+
+
+  <!-- ==============================
+       SUGESTÕES — ADICIONAR AO PEDIDO
+  ============================== -->
+  <section class="ped-sugestoes">
+    <div class="container">
+
+      <div class="text-center">
+        <span class="section-eyebrow">Aproveite e adicione</span>
+        <h2 class="section-title">Outras pranchas que você vai gostar</h2>
+        <p class="section-subtitle">
+          Complete seu pedido com mais uma opção do nosso catálogo.
+        </p>
+      </div>
+
+      <div class="ped-sugestoes-grid">
+
+        <!-- Sugestão 1 — Aluguel -->
+        <article class="produto-card">
+          <div class="produto-card-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=500&auto=format&fit=crop"
+              alt="Fish Retro 5'8"
+            />
+            <span class="produto-card-badge badge badge-aluguel">🤙 Aluguel</span>
+          </div>
+          <div class="produto-card-body">
+            <span class="produto-card-nome">Fish Retro 5'8</span>
+            <p class="produto-card-desc">Design clássico anos 70 com leveza e muito estilo.</p>
+            <div class="produto-card-preco">R$ 39,90 <span>/ dia</span></div>
+            <a href="produto.html" class="btn btn-primary btn-sm" style="margin-top:0.5rem;">+ Adicionar</a>
+          </div>
+        </article>
+
+        <!-- Sugestão 2 — Aluguel -->
+        <article class="produto-card">
+          <div class="produto-card-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1476673160081-cf065607f449?w=500&auto=format&fit=crop"
+              alt="Funboard 7'6"
+            />
+            <span class="produto-card-badge badge badge-aluguel">🤙 Aluguel</span>
+          </div>
+          <div class="produto-card-body">
+            <span class="produto-card-nome">Funboard 7'6</span>
+            <p class="produto-card-desc">Estabilidade e agilidade para qualquer nível de surf.</p>
+            <div class="produto-card-preco">R$ 44,90 <span>/ dia</span></div>
+            <a href="produto.html" class="btn btn-primary btn-sm" style="margin-top:0.5rem;">+ Adicionar</a>
+          </div>
+        </article>
+
+        <!-- Sugestão 3 — Venda -->
+        <article class="produto-card">
+          <div class="produto-card-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1531722569936-825d4eaf9e2d?w=500&auto=format&fit=crop"
+              alt="Shortboard Pro 6'2"
+            />
+            <span class="produto-card-badge badge badge-venda">🏄 Venda</span>
+          </div>
+          <div class="produto-card-body">
+            <span class="produto-card-nome">Shortboard Pro 6'2</span>
+            <p class="produto-card-desc">Prancha de competição para o surfista que quer evoluir.</p>
+            <div class="produto-card-preco">R$ 2.649,90</div>
+            <a href="produto.html" class="btn btn-primary btn-sm" style="margin-top:0.5rem;">+ Adicionar</a>
+          </div>
+        </article>
+
+        <!-- Sugestão 4 — Aluguel -->
+        <article class="produto-card">
+          <div class="produto-card-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1519046904884-53103b34b206?w=500&auto=format&fit=crop"
+              alt="Mini Malibu 7'2"
+            />
+            <span class="produto-card-badge badge badge-aluguel">🤙 Aluguel</span>
+          </div>
+          <div class="produto-card-body">
+            <span class="produto-card-nome">Mini Malibu 7'2</span>
+            <p class="produto-card-desc">Facilidade de remada e estabilidade para quem está começando.</p>
+            <div class="produto-card-preco">R$ 42,90 <span>/ dia</span></div>
+            <a href="produto.html" class="btn btn-primary btn-sm" style="margin-top:0.5rem;">+ Adicionar</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+  <!-- /SUGESTÕES -->
+
+
+  <!-- ==============================
+       CTA FINAL
+  ============================== -->
+  <section class="cta-banner">
+    <div class="cta-banner-bg" role="presentation"></div>
+    <div class="cta-banner-content">
+      <span class="section-eyebrow" style="color: var(--azul-claro)">Tudo pronto?</span>
+      <h2>O mar está te chamando!</h2>
+      <p>
+        Finalize seu pedido agora e garanta as melhores pranchas para a sua
+        próxima sessão. A Bedetti cuida do equipamento; você cuida das ondas.
+      </p>
+      <div class="cta-banner-actions">
+        <a href="produtos.html" class="btn btn-outline">Continuar Comprando</a>
+        <a href="#"             class="btn btn-primary">🌊 Finalizar Pedido</a>
+      </div>
+    </div>
+  </section>
+  <!-- /CTA -->
+
+
+  <!-- ==============================
+       FOOTER
+  ============================== -->
+  <footer class="site-footer">
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <img
+            src="https://i.ibb.co/dscyhtr1/Chat-GPT-Image-9-de-jun-de-2026-19-46-33-removebg-preview.png"
+            alt="Bedetti"
+          />
+          <p>
+            Aluguel e venda de pranchas com qualidade premium, atendimento especializado
+            e amor pelo surf. Do mar à memória.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h5>Navegação</h5>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="produtos.html">Pranchas</a></li>
+            <li><a href="busca.html">Buscar</a></li>
+            <li><a href="quem-somos.html">Quem Somos</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Serviços</h5>
+          <ul>
+            <li><a href="produtos.html">Aluguel de Pranchas</a></li>
+            <li><a href="produtos.html">Venda de Pranchas</a></li>
+            <li><a href="pedidos.html">Meus Pedidos</a></li>
+            <li><a href="cadastro.html">Criar Conta</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Contato</h5>
+          <ul>
+            <li><a href="#">📍 Av. do Mar, 420 — Floripa/SC</a></li>
+            <li><a href="#">📞 (48) 99999-0000</a></li>
+            <li><a href="#">✉️ contato@bedetti.com.br</a></li>
+            <li><a href="#">Seg–Sáb: 8h às 18h</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Bedetti — Aluguel e Venda de Pranchas. Todos os direitos reservados.</span>
+        <span>Feito com 🌊 para quem ama o mar</span>
+      </div>
+
+    </div>
+  </footer>
+  <!-- /FOOTER -->
+
+</body>
+</html>

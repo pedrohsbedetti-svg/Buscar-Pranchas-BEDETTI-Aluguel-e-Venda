@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buscar Pranchas — BEDETTI Aluguel e Venda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  
+  <header class="site-header">
+    <div class="header-inner">
+
+      <a href="index.html" class="header-logo">
+        <img
+          src="https://i.ibb.co/9kM6K6kV/imagem-2026-06-01-210527853-removebg-preview.png"
+          alt="Bedetti — Aluguel e Venda de Pranchas"
+        />
+      </a>
+
+      <nav class="header-nav" aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="produtos.html">Pranchas</a>
+        <a href="busca.html" class="active">Buscar</a>
+        <a href="quem-somos.html">Quem Somos</a>
+        <a href="contato.html">Contato</a>
+        <a href="cadastro.html">Cadastro</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="busca.html"   class="header-icon-btn" title="Buscar">🔍</a>
+        <a href="pedidos.html" class="header-icon-btn" title="Meu pedido">🛒</a>
+        <a href="cadastro.html" class="btn btn-primary btn-sm">Entrar</a>
+      </div>
+
+    </div>
+  </header>
+ 
+  <section class="busca-hero">
+    <div class="busca-hero-content">
+
+      <!-- breadcrumb -->
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Início</a>
+        <span>›</span>
+        <span>Buscar</span>
+      </nav>
+
+      <h1>Encontre a prancha perfeita para você</h1>
+      <p>Busque por modelo, tipo, nível ou modalidade — aluguel ou venda. Rápido e fácil.</p>
+
+      
+      <div class="busca-hero-form" role="search">
+        <input
+          type="search"
+          class="busca-hero-input"
+          placeholder="Busque por: Fish, Longboard, Shortboard, Evolution…"
+          aria-label="Campo de busca de pranchas"
+          value="Fish"
+        />
+        <div class="busca-hero-divider" aria-hidden="true"></div>
+        <select class="busca-hero-select" aria-label="Filtrar por modalidade">
+          <option value="">Modalidade</option>
+          <option value="aluguel">🤙 Aluguel</option>
+          <option value="venda">🏄 Venda</option>
+        </select>
+        <button class="busca-hero-btn" type="submit">🔍 Buscar</button>
+      </div>
+
+      
+      <div class="busca-sugestoes" aria-label="Buscas populares">
+        <span class="busca-sugestoes-label">Populares:</span>
+        <span class="busca-tag">Shortboard</span>
+        <span class="busca-tag">Longboard</span>
+        <span class="busca-tag">Fish</span>
+        <span class="busca-tag">Evolution</span>
+        <span class="busca-tag">Iniciante</span>
+        <span class="busca-tag">Aluguel por dia</span>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="busca-filtros-bar" role="toolbar" aria-label="Filtros ativos">
+    <div class="busca-filtros-bar-inner">
+
+      <div class="busca-chips-row">
+        <!-- chip com filtro ativo mostrando "x" para remover -->
+        <span class="busca-chip ativo">
+          Fish
+          <span class="chip-remove">✕</span>
+        </span>
+        <span class="busca-chip ativo-aluguel">
+          🤙 Aluguel
+          <span class="chip-remove">✕</span>
+        </span>
+        <!-- chips de filtro disponíveis -->
+        <span class="busca-chip">Shortboard</span>
+        <span class="busca-chip">Longboard</span>
+        <span class="busca-chip">Evolution</span>
+        <span class="busca-chip">Iniciante</span>
+        <span class="busca-chip">Intermediário</span>
+        <span class="busca-chip ativo-venda">🏄 Venda</span>
+      </div>
+
+      <div class="busca-sort-wrap">
+        <span class="busca-sort-label">Ordenar:</span>
+        <select class="busca-sort-select" aria-label="Ordenar resultados">
+          <option>Relevância</option>
+          <option>Menor preço</option>
+          <option>Maior preço</option>
+          <option>Mais avaliados</option>
+          <option>Mais novos</option>
+        </select>
+      </div>
+
+    </div>
+  </div>
+  <!-- /BARRA FILTROS -->
+
+
+  <!-- ==============================
+       CONTEÚDO PRINCIPAL
+  ============================== -->
+  <main class="busca-main">
+    <div class="container">
+      <div class="busca-layout">
+
+        <!-- ============================
+             SIDEBAR DE FILTROS
+        ============================ -->
+        <aside class="busca-sidebar" aria-label="Filtros de busca">
+
+          <div class="busca-sidebar-header">
+            <h3>🎯 Filtros</h3>
+            <button class="filtros-limpar-btn" type="button">Limpar tudo</button>
+          </div>
+
+          <div class="busca-sidebar-body">
+
+            <!-- Modalidade -->
+            <div class="busca-filtro-grupo">
+              <p class="busca-filtro-titulo">Modalidade</p>
+              <label>
+                <input type="checkbox" checked />
+                🤙 Aluguel (por dia)
+                <span class="filtro-count">6</span>
+              </label>
+              <label>
+                <input type="checkbox" />
+                🏄 Venda
+                <span class="filtro-count">6</span>
+              </label>
+            </div>
+
+            <!-- Tipo de prancha -->
+            <div class="busca-filtro-grupo">
+              <p class="busca-filtro-titulo">Tipo de Prancha</p>
+              <label>
+                <input type="checkbox" checked />
+                Fish
+                <span class="filtro-count">3</span>
+              </label>
+              <label>
+                <input type="checkbox" />
+                Shortboard
+                <span class="filtro-count">4</span>
+              </label>
+              <label>
+                <input type="checkbox" />
+                Longboard
+                <span class="filtro-count">3</span>
+              </label>
+              <label>
+                <input type="checkbox" />
+                Evolution
+                <span class="filtro-count">2</span>
+              </label>
+              <label>
+                <input type="checkbox" />
+                Funboard
+                <span class="filtro-count">2</span>
+              </label>
+              <label>
+                <input type="checkbox" />
+                Gun
+                <span class="filtro-count">1</span>
+              </label>
+            </div>
+
+            <!-- Nível do surfista -->
+            <div class="busca-filtro-grupo">
+              <p class="busca-filtro-titulo">Nível do Surfista</p>
+              <label>
+                <input type="checkbox" />
+                Iniciante
+                <span class="filtro-count">5</span>
+              </label>
+              <label>
+                <input type="checkbox" />
+                Intermediário
+                <span class="filtro-count">4</span>
+              </label>
+              <label>
+                <input type="checkbox" />
+                Avançado
+                <span class="filtro-count">3</span>
+              </label>
+            </div>
+
+            <!-- Tamanho -->
+            <div class="busca-filtro-grupo">
+              <p class="busca-filtro-titulo">Tamanho</p>
+              <label>
+                <input type="checkbox" />
+                Até 6'0
+                <span class="filtro-count">4</span>
+              </label>
+              <label>
+                <input type="checkbox" />
+                6'0 – 7'0
+                <span class="filtro-count">3</span>
+              </label>
+              <label>
+                <input type="checkbox" />
+                7'0 – 8'0
+                <span class="filtro-count">2</span>
+              </label>
+              <label>
+                <input type="checkbox" />
+                Acima de 8'0
+                <span class="filtro-count">3</span>
+              </label>
+            </div>
+
+            <!-- Faixa de preço -->
+            <div class="busca-filtro-grupo">
+              <p class="busca-filtro-titulo">Faixa de Preço</p>
+              <div class="busca-preco-range">
+                <input type="range" min="0" max="5000" value="2500" aria-label="Preço máximo" />
+                <div class="busca-preco-inputs">
+                  <input type="text" class="busca-preco-input" value="R$ 0" aria-label="Preço mínimo" />
+                  <span class="busca-preco-sep">—</span>
+                  <input type="text" class="busca-preco-input" value="R$ 2.500" aria-label="Preço máximo" />
+                </div>
+              </div>
+            </div>
+
+            <!-- Marca -->
+            <div class="busca-filtro-grupo">
+              <p class="busca-filtro-titulo">Marca</p>
+              <label>
+                <input type="checkbox" />
+                Channel Islands
+                <span class="filtro-count">2</span>
+              </label>
+              <label>
+                <input type="checkbox" />
+                Lost Surfboards
+                <span class="filtro-count">2</span>
+              </label>
+              <label>
+                <input type="checkbox" />
+                Rusty
+                <span class="filtro-count">2</span>
+              </label>
+              <label>
+                <input type="checkbox" />
+                JS Industries
+                <span class="filtro-count">2</span>
+              </label>
+              <label>
+                <input type="checkbox" />
+                Firewire
+                <span class="filtro-count">1</span>
+              </label>
+            </div>
+
+            <!-- Avaliação -->
+            <div class="busca-filtro-grupo">
+              <p class="busca-filtro-titulo">Avaliação Mínima</p>
+              <label><input type="checkbox" /> ★★★★★ (5 estrelas) <span class="filtro-count">5</span></label>
+              <label><input type="checkbox" /> ★★★★☆ (4+ estrelas) <span class="filtro-count">9</span></label>
+              <label><input type="checkbox" /> ★★★☆☆ (3+ estrelas) <span class="filtro-count">12</span></label>
+            </div>
+
+          </div>
+        </aside>
+        <!-- /SIDEBAR -->
+
+
+        <!-- ============================
+             ÁREA DE RESULTADOS
+        ============================ -->
+        <div class="busca-resultados-area">
+
+          <!-- toolbar de resultados -->
+          <div class="busca-toolbar">
+            <p class="busca-toolbar-info">
+              <strong>9 resultados</strong> encontrados para
+              <em>"Fish"</em> — filtrado por Aluguel
+            </p>
+            <div class="busca-view-btns" role="group" aria-label="Modo de visualização">
+              <button class="busca-view-btn ativo" title="Visualização em grade">⊞</button>
+              <button class="busca-view-btn"       title="Visualização em lista">☰</button>
+            </div>
+          </div>
+
+
+          <!-- ========================
+               GRID DE RESULTADOS
+          ======================== -->
+          <div class="busca-grid">
+
+            <!-- Resultado 1 — Aluguel -->
+            <article class="produto-card">
+              <div class="produto-card-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1574269909862-7e1d70bb8078?w=500&auto=format&fit=crop"
+                  alt="Fish 6'0"
+                />
+                <span class="produto-card-badge badge badge-aluguel">🤙 Aluguel</span>
+              </div>
+              <div class="produto-card-body">
+                <span class="produto-card-nome">Fish 6'0</span>
+                <p class="produto-card-desc">Leve, versátil e divertida. Perfeita para ondas curtas e médias com muita liberdade.</p>
+                <div class="produto-card-preco">R$ 49,90 <span>/ dia</span></div>
+                <div class="produto-card-footer">
+                  <div>
+                    <span class="produto-stars">★★★★★</span>
+                    <span class="produto-stars-count">(38)</span>
+                  </div>
+                </div>
+                <a href="produto.html" class="btn btn-primary btn-sm">Reservar Agora</a>
+              </div>
+            </article>
+
+            <!-- Resultado 2 — Aluguel -->
+            <article class="produto-card">
+              <div class="produto-card-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=500&auto=format&fit=crop"
+                  alt="Fish Retro 5'8"
+                />
+                <span class="produto-card-badge badge badge-aluguel">🤙 Aluguel</span>
+              </div>
+              <div class="produto-card-body">
+                <span class="produto-card-nome">Fish Retro 5'8</span>
+                <p class="produto-card-desc">Design clássico anos 70, leveza e fluidez para qualquer onda. Muito divertida.</p>
+                <div class="produto-card-preco">R$ 39,90 <span>/ dia</span></div>
+                <div class="produto-card-footer">
+                  <div>
+                    <span class="produto-stars">★★★★★</span>
+                    <span class="produto-stars-count">(44)</span>
+                  </div>
+                </div>
+                <a href="produto.html" class="btn btn-primary btn-sm">Reservar Agora</a>
+              </div>
+            </article>
+
+            <!-- Resultado 3 — Aluguel -->
+            <article class="produto-card">
+              <div class="produto-card-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1455264745730-cb3b76250173?w=500&auto=format&fit=crop"
+                  alt="Fish Swallow 6'2"
+                />
+                <span class="produto-card-badge badge badge-aluguel">🤙 Aluguel</span>
+              </div>
+              <div class="produto-card-body">
+                <span class="produto-card-nome">Fish Swallow 6'2</span>
+                <p class="produto-card-desc">Cauda swallow para máxima tração. Rápida e estável em ondas com menos força.</p>
+                <div class="produto-card-preco">R$ 54,90 <span>/ dia</span></div>
+                <div class="produto-card-footer">
+                  <div>
+                    <span class="produto-stars">★★★★☆</span>
+                    <span class="produto-stars-count">(21)</span>
+                  </div>
+                </div>
+                <a href="produto.html" class="btn btn-primary btn-sm">Reservar Agora</a>
+              </div>
+            </article>
+
+
+          
+            <div class="busca-promo-banner">
+              <span class="busca-promo-icon">🤙</span>
+              <div class="busca-promo-texto">
+                <h3>Alugue por 3 dias e pague 2!</h3>
+                <p>Promoção válida para pranchas Fish e Funboard. Aproveite antes que acabe.</p>
+              </div>
+              <a href="produtos.html" class="btn btn-outline">Ver oferta</a>
+            </div>
+
+
+            <!-- Resultado 4 — Venda -->
+            <article class="produto-card">
+              <div class="produto-card-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=500&auto=format&fit=crop"
+                  alt="Fish Twin 5'10"
+                />
+                <span class="produto-card-badge badge badge-venda">🏄 Venda</span>
+              </div>
+              <div class="produto-card-body">
+                <span class="produto-card-nome">Fish Twin 5'10</span>
+                <p class="produto-card-desc">Duas quilhas para soltar nas ondas ocas e rápidas. Surf veloz com muito estilo.</p>
+                <div class="produto-card-preco">R$ 1.649,90</div>
+                <div class="produto-card-footer">
+                  <div>
+                    <span class="produto-stars">★★★★☆</span>
+                    <span class="produto-stars-count">(22)</span>
+                  </div>
+                </div>
+                <a href="produto.html" class="btn btn-primary btn-sm">Comprar Agora</a>
+              </div>
+            </article>
+
+            <!-- Resultado 5 — Aluguel -->
+            <article class="produto-card">
+              <div class="produto-card-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1519046904884-53103b34b206?w=500&auto=format&fit=crop"
+                  alt="Fish Pro 5'6"
+                />
+                <span class="produto-card-badge badge badge-aluguel">🤙 Aluguel</span>
+              </div>
+              <div class="produto-card-body">
+                <span class="produto-card-nome">Fish Pro 5'6</span>
+                <p class="produto-card-desc">Modelo compacto e agressivo. Para surfistas de nível avançado em ondas ocas.</p>
+                <div class="produto-card-preco">R$ 64,90 <span>/ dia</span></div>
+                <div class="produto-card-footer">
+                  <div>
+                    <span class="produto-stars">★★★★★</span>
+                    <span class="produto-stars-count">(17)</span>
+                  </div>
+                </div>
+                <a href="produto.html" class="btn btn-primary btn-sm">Reservar Agora</a>
+              </div>
+            </article>
+
+            <!-- Resultado 6 — Venda -->
+            <article class="produto-card">
+              <div class="produto-card-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500&auto=format&fit=crop"
+                  alt="Fish Channel Islands 6'0"
+                />
+                <span class="produto-card-badge badge badge-venda">🏄 Venda</span>
+              </div>
+              <div class="produto-card-body">
+                <span class="produto-card-nome">Fish CI 6'0</span>
+                <p class="produto-card-desc">Channel Islands com construção epóxi leve. Alto desempenho em ondas pequenas.</p>
+                <div class="produto-card-preco">R$ 2.349,90</div>
+                <div class="produto-card-footer">
+                  <div>
+                    <span class="produto-stars">★★★★★</span>
+                    <span class="produto-stars-count">(29)</span>
+                  </div>
+                </div>
+                <a href="produto.html" class="btn btn-primary btn-sm">Comprar Agora</a>
+              </div>
+            </article>
+
+            <!-- Resultado 7 — Aluguel -->
+            <article class="produto-card">
+              <div class="produto-card-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1476673160081-cf065607f449?w=500&auto=format&fit=crop"
+                  alt="Fish Keel 5'9"
+                />
+                <span class="produto-card-badge badge badge-aluguel">🤙 Aluguel</span>
+              </div>
+              <div class="produto-card-body">
+                <span class="produto-card-nome">Fish Keel 5'9</span>
+                <p class="produto-card-desc">Quilhas keel para um deslize suave e veloz. Sensação única de fluidez nas ondas.</p>
+                <div class="produto-card-preco">R$ 47,90 <span>/ dia</span></div>
+                <div class="produto-card-footer">
+                  <div>
+                    <span class="produto-stars">★★★★☆</span>
+                    <span class="produto-stars-count">(13)</span>
+                  </div>
+                </div>
+                <a href="produto.html" class="btn btn-primary btn-sm">Reservar Agora</a>
+              </div>
+            </article>
+
+          
+            <article class="produto-card">
+              <div class="produto-card-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1531722569936-825d4eaf9e2d?w=500&auto=format&fit=crop"
+                  alt="Fish Firewire 5'11"
+                />
+                <span class="produto-card-badge badge badge-venda">🏄 Venda</span>
+              </div>
+              <div class="produto-card-body">
+                <span class="produto-card-nome">Fish Firewire 5'11</span>
+                <p class="produto-card-desc">Tecnologia Firewire com construção LFT. Levíssima, resistente e de alta performance.</p>
+                <div class="produto-card-preco">R$ 2.799,90</div>
+                <div class="produto-card-footer">
+                  <div>
+                    <span class="produto-stars">★★★★★</span>
+                    <span class="produto-stars-count">(11)</span>
+                  </div>
+                </div>
+                <a href="produto.html" class="btn btn-primary btn-sm">Comprar Agora</a>
+              </div>
+            </article>
+
+           
+            <article class="produto-card">
+              <div class="produto-card-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1520443240718-e2cda81c4740?w=500&auto=format&fit=crop"
+                  alt="Fish Plus 6'4"
+                />
+                <span class="produto-card-badge badge badge-aluguel">🤙 Aluguel</span>
+              </div>
+              <div class="produto-card-body">
+                <span class="produto-card-nome">Fish Plus 6'4</span>
+                <p class="produto-card-desc">Versão com mais volume do clássico Fish. Ideal para iniciantes que querem mais fluidez.</p>
+                <div class="produto-card-preco">R$ 44,90 <span>/ dia</span></div>
+                <div class="produto-card-footer">
+                  <div>
+                    <span class="produto-stars">★★★★★</span>
+                    <span class="produto-stars-count">(26)</span>
+                  </div>
+                </div>
+                <a href="produto.html" class="btn btn-primary btn-sm">Reservar Agora</a>
+              </div>
+            </article>
+
+          </div>
+          
+
+
+          <!-- PAGINAÇÃO -->
+          <nav class="busca-paginacao" aria-label="Paginação dos resultados">
+            <button class="busca-page-btn">← Anterior</button>
+            <button class="busca-page-btn ativo">1</button>
+            <button class="busca-page-btn">2</button>
+            <button class="busca-page-btn">3</button>
+            <span style="color:var(--cinza-texto); padding: 0 0.3rem">…</span>
+            <button class="busca-page-btn">6</button>
+            <button class="busca-page-btn">Próxima →</button>
+          </nav>
+
+        </div>
+     
+
+      </div><!
+    </div>
+  </main>
+ 
+
+  <section class="busca-recentes">
+    <div class="container">
+
+      <div class="text-center">
+        <span class="section-eyebrow">Descubra mais</span>
+        <h2 class="section-title">Outras buscas populares</h2>
+      </div>
+
+      <div class="busca-recentes-grid">
+
+        <div class="busca-recentes-bloco">
+          <h4>🕐 Buscas recentes</h4>
+          <div class="busca-recentes-lista">
+            <span class="busca-recente-item">🔍 Fish</span>
+            <span class="busca-recente-item">🔍 Longboard</span>
+            <span class="busca-recente-item">🔍 Evolution 7'0</span>
+            <span class="busca-recente-item">🔍 Aluguel iniciante</span>
+            <span class="busca-recente-item">🔍 Shortboard avançado</span>
+          </div>
+        </div>
+
+        <div class="busca-recentes-bloco">
+          <h4>🔥 Mais buscados agora</h4>
+          <div class="busca-recentes-lista">
+            <span class="busca-recente-item">📈 Fish 6'0 aluguel</span>
+            <span class="busca-recente-item">📈 Longboard venda</span>
+            <span class="busca-recente-item">📈 Prancha iniciante</span>
+            <span class="busca-recente-item">📈 Shortboard performance</span>
+            <span class="busca-recente-item">📈 Alugar prancha por dia</span>
+            <span class="busca-recente-item">📈 Fish retro</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+  <
+  <section class="cta-banner">
+    <div class="cta-banner-bg" role="presentation"></div>
+    <div class="cta-banner-content">
+      <span class="section-eyebrow" style="color:var(--azul-claro)">Pronto para o mar?</span>
+      <h2>Não encontrou o que procurava?</h2>
+      <p>Fale com nossos especialistas e encontramos a prancha ideal para o seu estilo e nível de surf.</p>
+      <div class="cta-banner-actions">
+        <a href="contato.html"  class="btn btn-outline">Falar com Especialista</a>
+        <a href="produtos.html" class="btn btn-primary">Ver Catálogo Completo</a>
+      </div>
+    </div>
+  </section>
+
+
+
+  <footer class="site-footer">
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <img
+            src="https://i.ibb.co/dscyhtr1/Chat-GPT-Image-9-de-jun-de-2026-19-46-33-removebg-preview.png"
+            alt="Bedetti"
+          />
+          <p>
+            Aluguel e venda de pranchas com qualidade premium, atendimento especializado
+            e amor pelo surf. Do mar à memória.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h5>Navegação</h5>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="produtos.html">Pranchas</a></li>
+            <li><a href="busca.html">Buscar</a></li>
+            <li><a href="quem-somos.html">Quem Somos</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Serviços</h5>
+          <ul>
+            <li><a href="produtos.html">Aluguel de Pranchas</a></li>
+            <li><a href="produtos.html">Venda de Pranchas</a></li>
+            <li><a href="pedidos.html">Meus Pedidos</a></li>
+            <li><a href="cadastro.html">Criar Conta</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Contato</h5>
+          <ul>
+            <li><a href="#">📍 Av. do Mar, 420 — Floripa/SC</a></li>
+            <li><a href="#">📞 (48) 99999-0000</a></li>
+            <li><a href="#">✉️ contato@bedetti.com.br</a></li>
+            <li><a href="#">Seg–Sáb: 8h às 18h</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Bedetti — Aluguel e Venda de Pranchas. Todos os direitos reservados.</span>
+        <span>Feito com 🌊 para quem ama o mar</span>
+      </div>
+
+    </div>
+  </footer>
+  <!-- /FOOTER -->
+
+</body>
+</html>
